@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Артем Косолапов — джинсы своими руками и помощь со стилем</title>
+  <meta name="description" content="Шью джинсы на швейной машинке и помогаю подобрать образ. Портфолио и контакты.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home">Артем Косолапов</a>
+    <nav aria-label="Основное меню">
+      <a href="#home">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero denim" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Шью джинсы и помогаю красиво одеваться</h1>
+          <p class="lead">Крою и строчу на своей швейной машинке, а ещё подсказываю, что с чем носить, чтобы вещи шли именно вам.</p>
+          <p class="actions">
+            <a class="button" href="#contacts">Написать мне</a>
+            <a class="button ghost" href="#portfolio">Посмотреть портфолио</a>
+          </p>
+        </div>
+        <img class="hero-photo" src="img/arch-720.webp" srcset="img/arch-480.webp 480w, img/arch-720.webp 720w" sizes="(max-width: 760px) 90vw, 400px" alt="Образ: белый лонгслив с принтом и широкие чёрные брюки, снято под аркой" width="720" height="1280" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <img class="photo" src="img/detail-460.webp" alt="Крупный план чёрных джинсов клёш: швы и крой" width="460" height="575">
+        <div>
+          <h2>Обо мне</h2>
+          <p>Меня зовут Артем. Мне нравится одежда, которая сидит по фигуре и говорит о характере хозяина. Готовые джинсы редко подходят сразу: то в поясе свободно, то длина не та. Поэтому я шью их сам.</p>
+          <p>Сначала мы обсуждаем, как вы будете их носить. Потом я снимаю мерки, выбираю с вами деним и цвет нитки, строчу и подгоняю посадку на примерке.</p>
+          <h3>С чем можно обратиться</h3>
+          <ul class="services">
+            <li><b>Джинсы по меркам.</b> Прямые, широкие или клёш.</li>
+            <li><b>Подбор образа.</b> Под учёбу, работу, свидание или праздник.</li>
+            <li><b>Разбор гардероба.</b> Найдём новые сочетания из того, что уже есть.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="concrete">
+      <div class="wrap">
+        <h2>Портфолио</h2>
+        <p class="intro">Мои джинсы и образы, которые я собираю.</p>
+        <div class="gallery">
+          <figure><img src="img/jeans-960.webp" srcset="img/jeans-480.webp 480w, img/jeans-960.webp 960w" sizes="(max-width: 760px) 90vw, 340px" alt="Чёрные джинсы клёш и белый лонгслив с принтом" loading="lazy" width="960" height="1280"><figcaption>Чёрный клёш и белый верх</figcaption></figure>
+          <figure><img src="img/black-960.webp" srcset="img/black-480.webp 480w, img/black-960.webp 960w" sizes="(max-width: 760px) 90vw, 340px" alt="Полностью чёрный образ" loading="lazy" width="960" height="1280"><figcaption>Всё в чёрном</figcaption></figure>
+          <figure class="wide"><img src="img/gate-1280.webp" srcset="img/gate-640.webp 640w, img/gate-1280.webp 1280w" sizes="(max-width: 760px) 90vw, 340px" alt="Белое худи на фоне кованых ворот" loading="lazy" width="1280" height="1109"><figcaption>Белое худи и тёмный низ</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="denim">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Контакты</h2>
+          <p>Расскажите, что хотите сшить или для какого случая нужен образ.</p>
+          <p class="direct">
+            <a href="tel:+79780930249">+7 978 093-02-49</a><br>
+            <a href="mailto:scp106.colla@mail.ru">scp106.colla@mail.ru</a>
+          </p>
+        </div>
+        <form id="form" novalidate>
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <p class="error" id="name-error"></p>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <p class="error" id="email-error"></p>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="error" id="message-error"></p>
+          <button class="button" type="submit">Отправить письмо</button>
+          <p class="status" id="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <p>© 2026 Артем Косолапов</p>
+      <p class="social">
+        <a href="https://m.vk.ru/artemkossolapov" target="_blank" rel="noopener"><img src="img/icon-vk.svg" alt="" width="24" height="24">ВКонтакте</a>
+        <a href="https://max.ru/u/f9LHodD0cOKYzcUv20qLSEcwB61CgzQjNYXFC0XWbQxYybWI7aUJeTMgNBo" target="_blank" rel="noopener"><img src="img/icon-max.svg" alt="" width="24" height="24">MAX</a>
+      </p>
+      <p><a href="tel:+79780930249">+7 978 093-02-49</a><br><a href="mailto:scp106.colla@mail.ru">scp106.colla@mail.ru</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
